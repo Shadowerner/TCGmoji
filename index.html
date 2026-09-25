@@ -233,7 +233,7 @@ html{-webkit-tap-highlight-color:transparent}button,input,.tcgCard,.foil,.navIte
 .accountBtn{display:none!important}
 @media(max-width:700px){.menuShade{inset:64px 0 0}.sideMenu{left:8px;top:calc(100% + 7px);width:min(280px,calc(100vw - 16px))}}
 </style>
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2">// Empêche le balayage horizontal de la page uniquement pendant l'ouverture des cartes.
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script>// Empêche le balayage horizontal de la page uniquement pendant l'ouverture des cartes.
 (()=>{let sx=0,sy=0;const o=()=>document.getElementById('open');document.addEventListener('touchstart',e=>{if(!o()?.classList.contains('active'))return;const t=e.touches[0];sx=t.clientX;sy=t.clientY},{passive:true});document.addEventListener('touchmove',e=>{if(!o()?.classList.contains('active'))return;const t=e.touches[0],dx=t.clientX-sx,dy=t.clientY-sy;if(Math.abs(dx)>Math.abs(dy)&&Math.abs(dx)>8)e.preventDefault()},{passive:false})})();
 </script>
 <style id="collection-v31-css">
