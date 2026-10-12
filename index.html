@@ -240,7 +240,18 @@ html{-webkit-tap-highlight-color:transparent}button,input,.tcgCard,.foil,.navIte
 <style id="collection-v31-css">
 .collectionOverview{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:15px 0}.collectionStat{padding:13px 12px;background:linear-gradient(145deg,#141e32,#0e1525);border:1px solid #2b3854;border-radius:14px}.collectionStat b{display:block;font-size:22px}.collectionStat span{display:block;color:#8793aa;font-size:10px;margin-top:3px}.collectionProgress{grid-column:1/-1;padding:11px 13px;background:#0d1423;border:1px solid #293651;border-radius:13px}.collectionProgressTop{display:flex;justify-content:space-between;gap:10px;font-size:11px;margin-bottom:7px}.collectionProgressTop span{color:#aab5ca}.collectionProgressBar{height:7px;background:#19233a;border-radius:99px;overflow:hidden}.collectionProgressBar i{display:block;height:100%;background:linear-gradient(90deg,#5e9fff,#a57cff,#e4c266);border-radius:99px}.collectionTools{display:flex;gap:10px;align-items:center}.collectionTools .search{margin:15px 0}.collectionSort{width:180px;min-height:46px;padding:0 12px;border-radius:12px;background:#10172a;color:#e9efff;border:1px solid #303b57;font-weight:800}.collectionFilters{justify-content:flex-start}.colCard{min-height:175px;display:flex;flex-direction:column;justify-content:center;transition:transform .16s,box-shadow .16s,border-color .16s}.colCard:hover{transform:translateY(-3px);border-color:#526b99}.colCard .big{height:86px;display:grid;place-items:center}.colCard .rar{color:#d2b05b}.collectionEmpty{text-align:center;padding:35px 15px;border:1px dashed #33415d;border-radius:16px;color:#8793aa}.flagVisual{max-width:68px;max-height:48px;object-fit:contain}.collectionTools+.collectionFilters{margin-top:8px}@media(max-width:700px){.collectionOverview{grid-template-columns:repeat(2,1fr)}.collectionTools{display:grid;grid-template-columns:1fr}.collectionTools .search{margin:10px 0}.collectionSort{width:100%}.collectionGrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.colCard{min-height:165px;padding:9px}.colCard .big{font-size:50px;height:76px}.collectionFilters{overflow:auto;flex-wrap:nowrap;justify-content:flex-start;padding-bottom:3px}.collectionFilters .filter{white-space:nowrap}}
 </style>
-</head>
+<style>
+/* TCGMOJI_MOBILE_STATUS_FIX */
+@media (max-width: 700px) {
+  #stockPill, #hoursPill, #hourglassPill, .stock-pill, .hours-pill, .hourglass-pill,
+  [id*="stockPill"], [id*="hourglass"], [id*="sablier"] {
+    display: inline-flex !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    max-width: 100% !important;
+  }
+}
+</style></head>
 <body>
 <div class="app" id="appShell">
 <header class="top">
