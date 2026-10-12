@@ -251,7 +251,29 @@ html{-webkit-tap-highlight-color:transparent}button,input,.tcgCard,.foil,.navIte
     max-width: 100% !important;
   }
 }
-</style></head>
+</style>
+<style id="TCGMOJI_MOBILE_STATUS_FIX_V2">
+@media (max-width: 800px) {
+  .topPills {
+    display: flex !important;
+    width: 100% !important;
+    flex: 0 0 100% !important;
+    order: 4 !important;
+    justify-content: flex-start !important;
+    align-items: center !important;
+    gap: 7px !important;
+    margin-left: 0 !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+  }
+  .topPills .pill {
+    display: inline-flex !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+  }
+}
+</style>
+</head>
 <body>
 <div class="app" id="appShell">
 <header class="top">
