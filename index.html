@@ -252,13 +252,6 @@ if(e.key==='F12'||code==='F12'||(c&&sh&&['KeyI','KeyJ','KeyC','KeyK'].includes(c
 </style>
 </head>
 <body>
-<div id="projectStopOverlay" style="position:fixed;inset:0;z-index:200000;display:grid;place-items:center;padding:18px;background:rgba(15,14,12,.92);backdrop-filter:blur(6px)">
-  <div style="width:min(460px,94vw);background:#171512;border:1px solid #2e2a22;border-radius:8px;padding:26px;text-align:center;color:#efe7d4">
-    <div style="font-family:'Iowan Old Style','Palatino Linotype',Palatino,Georgia,serif;font-size:30px;font-weight:700;letter-spacing:-.5px;margin-bottom:16px">TCG<b style="color:#c9a24a">moji</b></div>
-    <p style="margin:0 0 22px;line-height:1.6;font-size:15px;color:#efe7d4">Malheureusement j'ai décider d'arrêter le projet TCGmoji désolé pour tout ceux qui venais régulièrement mais c'était un projet trop ambitieux pour moi étant un petit dev solo mais le site reste entièrement jouable</p>
-    <button type="button" onclick="document.getElementById('projectStopOverlay').remove()" style="min-height:46px;padding:0 28px;border:0;border-radius:6px;background:#c9a24a;color:#16110a;font-weight:900;letter-spacing:.06em;cursor:pointer">OK</button>
-  </div>
-</div>
 <div class="app" id="appShell">
 <header class="top">
 <button class="menuToggle" id="menuToggle" aria-label="Ouvrir le menu" aria-expanded="false" onclick="toggleMenu()"><span></span><span></span><span></span></button>
@@ -469,6 +462,30 @@ html,body,body{background:var(--ink);color:var(--bone)}
 @media(max-width:350px){.top{flex-wrap:wrap}.topPills{flex-basis:100%;margin-left:0}}
 @media(orientation:landscape) and (max-height:480px){.packHero{width:130px}}
 </style>
+<!-- Message de fin de projet : affiché à chaque arrivée sur le site -->
+<style>
+#tcgmojiNotice{position:fixed;inset:0;z-index:10001;display:grid;place-items:center;padding:18px;background:rgba(0,0,0,.82);backdrop-filter:blur(7px)}
+#tcgmojiNotice[hidden]{display:none}
+#tcgmojiNotice .noticeBox{width:min(480px,100%);padding:30px 26px;text-align:center;background:#171512;border:1px solid #8d7131;border-radius:10px;box-shadow:0 24px 80px #000b;color:#efe7d4}
+#tcgmojiNotice h2{margin:0 0 16px;font-family:Georgia,serif;font-size:25px;font-weight:600;color:#c9a24a}
+#tcgmojiNotice p{margin:0;color:#d4cbb8;font-size:15px;line-height:1.7}
+#tcgmojiNotice button{min-width:130px;margin-top:24px;padding:13px 24px;border:0;border-radius:6px;background:#c9a24a;color:#16110a;font:700 14px inherit;cursor:pointer}
+#tcgmojiNotice button:hover{filter:brightness(1.1)}
+</style>
+<div id="tcgmojiNotice" role="dialog" aria-modal="true" aria-labelledby="tcgmojiNoticeTitle">
+  <div class="noticeBox">
+    <h2 id="tcgmojiNoticeTitle">Une annonce importante</h2>
+    <p>Malheureusement j'ai décider d'arrêter le projet TCGmoji désolé pour tout ceux qui venais régulièrement mais c'était un projet trop ambitieux pour moi étant un petit dev solo mais le site reste entièrement jouable</p>
+    <button type="button" id="tcgmojiNoticeOk">OK</button>
+  </div>
+</div>
+<script>
+(()=>{
+  const notice=document.getElementById('tcgmojiNotice');
+  const ok=document.getElementById('tcgmojiNoticeOk');
+  ok.addEventListener('click',()=>notice.hidden=true);
+})();
+</script>
 </body></html>
 <style>
 /* Correctif tactile mobile : aucun flash/surlignage bleu sur les cartes */
